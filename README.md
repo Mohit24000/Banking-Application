@@ -1,82 +1,59 @@
 This is my project structure.
 
+##  Project Structure
+
+```text
 BankingApp
-├── .mvn/
-│   └── wrapper/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── com/
-│   │   │       └── banking/
-│   │   │           └── BankingApp/
-│   │   │               ├── aspect/
+├── .mvn
+│   └── wrapper
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── banking
+│   │   │           └── BankingApp
+│   │   │               ├── aspect
 │   │   │               │   └── AuditAspect.java
-│   │   │               │
-│   │   │               ├── config/
+│   │   │               ├── config
 │   │   │               │   ├── ApplicationConfig.java
 │   │   │               │   ├── EmailConfig.java
 │   │   │               │   ├── JwtAuthenticationFilter.java
 │   │   │               │   └── SecurityConfig.java
-│   │   │               │
-│   │   │               ├── controller/
+│   │   │               ├── controller
 │   │   │               │   ├── AccountController.java
-│   │   │               │   ├── AuditController.java
 │   │   │               │   ├── AuthController.java
+│   │   │               │   ├── AuditController.java
 │   │   │               │   └── TransactionController.java
-│   │   │               │
-│   │   │               ├── dto/
+│   │   │               ├── dto
 │   │   │               │   ├── AccountDTO.java
-│   │   │               │   ├── CreateAccountRequest.java
-│   │   │               │   ├── DepositRequest.java
-│   │   │               │   ├── WithdrawRequest.java
-│   │   │               │   ├── TransferRequest.java
-│   │   │               │   ├── LoginRequest.java
-│   │   │               │   ├── RegisterRequest.java
-│   │   │               │   └── VerifyRequest.java
-│   │   │               │
-│   │   │               ├── exception/
+│   │   │               │   │   └── CreateAccountRequest.java
+│   │   │               ├── exception
 │   │   │               │   └── GlobalExceptionHandler.java
-│   │   │               │
-│   │   │               ├── model/
+│   │   │               ├── model
 │   │   │               │   ├── Account.java
 │   │   │               │   ├── Transaction.java
-│   │   │               │   ├── AuditLog.java
 │   │   │               │   ├── User.java
 │   │   │               │   └── Role.java
-│   │   │               │
-│   │   │               ├── repository/
+│   │   │               ├── repository
 │   │   │               │   ├── AccountRepository.java
 │   │   │               │   ├── TransactionRepository.java
 │   │   │               │   ├── AuditRepository.java
 │   │   │               │   ├── UserRepository.java
 │   │   │               │   └── RoleRepository.java
-│   │   │               │
-│   │   │               ├── response/
-│   │   │               │   ├── AccountCreateResponse.java
-│   │   │               │   ├── DepositWithdrawResponse.java
-│   │   │               │   ├── TransactionResponse.java
-│   │   │               │   ├── LoginResponse.java
-│   │   │               │   └── RegisterResponse.java
-│   │   │               │
-│   │   │               ├── service/
+│   │   │               ├── service
 │   │   │               │   ├── AccountService.java
 │   │   │               │   ├── TransactionService.java
 │   │   │               │   ├── AuthService.java
 │   │   │               │   ├── EmailService.java
-│   │   │               │   ├── JwtService.java
 │   │   │               │   └── AuditService.java
-│   │   │               │
 │   │   │               └── BankingAppApplication.java
-│   │   │
-│   │   └── resources/
-│   │       ├── templates/
-│   │       ├── static/
-│   │       │   └── email/
+│   │   └── resources
+│   │       ├── templates
+│   │       ├── static
+│   │       │   └── email
 │   │       │       └── anya.png
 │   │       └── application.properties
-│   │
-│   └── test/
-│
+│   └── test
 ├── .gitignore
 ├── HELP.md
 ├── LICENSE
@@ -84,7 +61,7 @@ BankingApp
 └── pom.xml
 
 
-	# 🏦 Banking Application – Spring Boot Backend
+	#  Banking Application – Spring Boot Backend
 
 A **secure and scalable Banking Application backend** built using **Spring Boot**, featuring JWT authentication, role-based access control, auditing, transaction management, and email notifications.
 
